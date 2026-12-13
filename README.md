@@ -1,6 +1,8 @@
 # Snippets_of_Code
 
-Small, self-contained programs I write while learning and for quick reference. Each file solves one exercise and can be run on its own.
+Python practice exercises and learning notes. Each file solves one exercise and can be run on its own.
+
+**Status:** Learning repository, growing as I progress.
 
 ## Layout
 
@@ -11,7 +13,7 @@ Small, self-contained programs I write while learning and for quick reference. E
 | `Python/03_Loops/For` | `for` loops | `F01.py` – `F02.py` |
 | `Python/03_Loops/While` | `while` loops | `W01.py` – `W10.py` |
 
-Naming: a letter for the topic plus a two-digit number (`B` basics, `P` problem, `F` for, `W` while). Most files start with a comment stating the exercise.
+Naming: a letter for the topic plus a two-digit number (`B` basics, `P` problem, `F` for, `W` while). Many files start with a comment stating the exercise.
 
 ## Run a snippet
 
